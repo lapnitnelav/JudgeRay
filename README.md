@@ -36,6 +36,25 @@ A live talent show competition platform. Audiences vote, judges score, and one j
 
 ---
 
+## Screenshots
+
+**Homepage** — Live Now / Upcoming / Past Competitions
+![Homepage](imgs/Screenshot%202026-06-01%20212643.png)
+
+**Active contest** — LIVE act highlighted, judge scores with gradient, thumbs voting, mystery judge masked
+![Active contest](imgs/Screenshot%202026-06-01%20212656.png)
+
+**Finished contest** — leaderboard podium, all judge scores revealed including mystery judge
+![Finished contest](imgs/Screenshot%202026-06-01%20212721.png)
+
+**Admin dashboard** — stat cards linking to filtered views
+![Admin dashboard](imgs/Screenshot%202026-06-01%20212739.png)
+
+**Judge panel** — active act highlighted, score button per act
+![Judge panel](imgs/Screenshot%202026-06-01%20212913.png)
+
+---
+
 ## Stack
 
 | Layer    | Choice                                      |
